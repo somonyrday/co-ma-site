@@ -3,17 +3,12 @@
 @font-face { font-family: Satoshi; font-weight: 700; font-display: swap; src: url(fonts/satoshi-bold.woff) format("woff"); }
 @font-face { font-family: Satoshi; font-weight: 900; font-display: swap; src: url(fonts/satoshi-black.woff) format("woff"); }
 
-/* Colours match the app's tokens (Theme.swift / YoursTabTokens.swift). */
+/* Colours match the app's light tokens (Theme.swift / YoursTabTokens.swift). Light only, by choice. */
 :root {
+  color-scheme: light;
   --bg: #fbf7f1; --ink: #241c16; --muted: #7a6a5c; --line: #e7e0d5;
-  --panel: #ffffff; --bubble: #f1ece0; --lime: #d9f2b4; --link: #56732b;
+  --panel: #ffffff; --bubble: #f1ece0; --lime: #d9f2b4;
   --heart: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 21s-7.5-4.6-9.7-9.1C.6 8.4 2.9 4.5 6.8 4.5c2.1 0 3.4 1.1 5.2 3.1 1.8-2 3.1-3.1 5.2-3.1 3.9 0 6.2 3.9 4.5 7.4C19.5 16.4 12 21 12 21z'/%3E%3C/svg%3E");
-}
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #14100c; --ink: #f4ede4; --muted: #a2917f; --line: #30271f;
-    --panel: #1f1913; --bubble: #2b2520; --lime: #2e3b17; --link: #afc891;
-  }
 }
 * { box-sizing: border-box; }
 body {
@@ -66,8 +61,6 @@ footer a:hover { text-decoration: underline; }
   background: var(--ink); color: var(--bg); padding: 17px 28px; border-radius: 999px;
   font-weight: 700; font-size: 18px; line-height: 1.2;
 }
-.notify-link { font-weight: 700; font-size: 18px; color: var(--link); text-underline-offset: 4px; }
-.notify-link:hover { color: var(--ink); }
 
 .chat {
   flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 18px;
